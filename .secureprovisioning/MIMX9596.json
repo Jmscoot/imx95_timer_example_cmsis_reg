@@ -1,0 +1,61 @@
+{
+  "mcux_info": {
+	  "device": "MIMX9596",
+	  "core": "cm7",
+	  "supports_sec_write": true
+  },
+
+  "cli_args": {
+	"-w": "",
+    "--device": "MIMX9596",
+    "--boot-device-type": "serial-downloader",
+    "--boot-type": "unsigned",
+    "build": [],
+	  "--target-image": "",
+    "--additional-images": {
+      "images": [
+        {
+          "entry_type": "oei_ddr",
+          "container_set": "#1",
+          "extra_settings": {
+            "lpddr_imem_path": "",
+            "lpddr_imem_qb_path": "",
+            "lpddr_dmem_path": "",
+            "lpddr_dmem_qb_path": "",
+            "oei_ddr_path": ""
+          }
+        },
+        {
+          "entry_type": "oei_tcm",
+          "container_set": "#1",
+          "extra_settings": {
+            "oei_tcm_path": ""
+          }
+        },
+        {
+          "entry_type": "system_manager",
+          "container_set": "#1",
+          "extra_settings": {
+            "system_manager_path": ""
+          }
+        },
+        {
+          "entry_type": "cortex_m7_app",
+          "container_set": "#1",
+          "extra_settings": {
+            "cortex_m7_app_path": ""
+          }
+        },
+        {
+          "entry_type": "v2x_dummy",
+          "container_set": "#1",
+          "extra_settings": {
+            "v2x_dummy": "true"
+          }
+        }
+      ]
+    },
+    "--ele-firmware": "",
+    "--save-settings": []
+  }
+}
